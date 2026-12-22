@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+- [修复] 移植上游 #2903，使用 TA-Lib 与 NumPy 回退统一 RSI 临界值判定，避免连续平盘时信号漂移。
+
 <!-- 新条目格式：- [类型] 描述（类型取值：新功能/改进/修复/文档/测试/chore）-->
 
 ## [3.37.0] - 2026-12-20
